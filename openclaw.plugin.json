@@ -1,0 +1,21 @@
+{
+  "id": "speaches-stt",
+  "name": "Speaches STT",
+  "description": "Local Speaches realtime transcription provider for OpenClaw voice-call.",
+  "version": "0.1.0",
+  "activation": {
+    "onStartup": true,
+    "onProviders": ["speaches"]
+  },
+  "providerAuthEnvVars": {
+    "speaches": ["SPEACHES_API_KEY"]
+  },
+  "contracts": {
+    "realtimeTranscriptionProviders": ["speaches"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
